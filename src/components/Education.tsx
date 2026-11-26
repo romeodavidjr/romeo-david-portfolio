@@ -33,10 +33,15 @@ export default function Education() {
               <span className="h-px flex-1 bg-border" aria-hidden />
             </div>
             <ul className="flex list-none flex-col gap-3 p-0">
-              {education.map((item) => (
+              {education.map((item) => {
+                const majorMatch = item.title.match(/^(.*?)\s+(\([^)]+\))$/);
+                const degreeTitle = majorMatch ? majorMatch[1] : item.title;
+                const major = majorMatch?.[2];
+                return (
                 <li key={item.title} data-reveal="" className="tile p-5 sm:p-6">
                   <h3 className="font-display text-[1.65rem] leading-[1.12] text-text sm:text-[1.9rem]">
-                    {item.title}
+                    {degreeTitle}
+                    {major ? <span className="block">{major}</span> : null}
                   </h3>
                   <p className="mt-3 text-[0.98rem] text-text-body">
                     {item.institution}
@@ -47,7 +52,8 @@ export default function Education() {
                     </p>
                   ) : null}
                 </li>
-              ))}
+                );
+              })}
             </ul>
           </div>
         </ScrollReveal>
