@@ -4,7 +4,7 @@
   copyrightName: "Romeo B. David Jr., PECE, ASEAN Eng., P. Eng. (SCE)",
   title: "Senior Telecommunications Engineer | Data & Automation Team Lead",
   tagline:
-    "19+ years of experience in telecom operations, multi-vendor networks, and custom automation development",
+    "19+ years in telecom operations. 97.8% SLA across 100+ ATMS sites, with automation tools I built and use daily.",
   email: "romeo_davidjr@yahoo.com",
   linkedin: "https://linkedin.com/in/romeodavidjr",
   linkedinDisplay: "linkedin.com/in/romeodavidjr",
@@ -20,12 +20,6 @@ export const about = {
   paragraphs: [
     "Senior Telecommunications Engineer with 19+ years in multi-vendor network operations and automation. Leads O&M for IDEMIA MestaFusion ATMS across 100+ sites in KSA Central Region, with 97.8% YTD SLA compliance and 21.2h average MTTR. Builds Python and PowerShell tools and Power BI dashboards with Generative and Agentic AI-assisted development, cutting daily data processing by 65–80%.",
     "I design and supervise specialized AI agents that help run operations: ingesting and tracking field tickets against SLAs, maintaining a live map of deployed sites, reporting spare-parts usage, and supporting planning and timesheet workflows. I review their output and keep final decisions with me.",
-  ],
-  highlights: [
-    { label: "Years Experience", value: "19+" },
-    { label: "SLA Compliance", value: "97.8%" },
-    { label: "Avg. MTTR", value: "21.2h" },
-    { label: "Sites Overseen", value: "100+" },
   ],
 };
 

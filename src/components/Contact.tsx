@@ -51,7 +51,7 @@ export default function Contact() {
             index="08"
             eyebrow="Contact"
             title="Let's connect"
-            description="Open to opportunities, collaborations, and technical discussions."
+            description="Open to senior telecom and automation roles. Recruiters, let's talk."
           />
         </ScrollReveal>
 

@@ -38,7 +38,7 @@ const jetbrainsMono = JetBrains_Mono({
 const pageTitle =
   "Romeo B. David Jr. | Senior Telecommunications Engineer & Automation";
 const pageDescription =
-  "Senior Telecommunications Engineer with 19+ years of experience in telecom operations, ATMS, Python automation, and data analytics. Based in Riyadh, KSA.";
+  "Senior Telecom Engineer: 97.8% SLA across 100+ ATMS sites, 21.2h MTTR, and Python/Power BI automation tools. Based in Riyadh, open to relocation.";
 
 export const metadata: Metadata = {
   title: {

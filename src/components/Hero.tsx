@@ -31,7 +31,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="stage-light relative overflow-hidden pt-24 pb-6 sm:pt-32 sm:pb-12 lg:flex lg:min-h-[100svh] lg:flex-col lg:justify-end lg:pt-36 lg:pb-16"
+      className="stage-light relative overflow-hidden pt-20 pb-6 sm:pt-32 sm:pb-12 lg:flex lg:min-h-[100svh] lg:flex-col lg:justify-end lg:pt-36 lg:pb-16"
     >
       <div className="hero-light hero-light-a" aria-hidden />
       <div className="hero-light hero-light-b" aria-hidden />
@@ -77,7 +77,7 @@ export default function Hero() {
               {siteConfig.tagline}
             </p>
 
-            <div className="animate-fade-in-up animation-delay-400 mt-9 flex flex-wrap gap-3 opacity-0">
+            <div className="animate-fade-in-up animation-delay-400 mt-6 flex flex-wrap gap-3 sm:mt-9 opacity-0">
               <a href="#projects" className="btn btn-primary">
                 View Projects
                 <ArrowUpRight size={16} strokeWidth={2} aria-hidden />
@@ -103,7 +103,7 @@ export default function Hero() {
               className="pointer-events-none absolute inset-0 translate-x-3 translate-y-3 rounded-[1.25rem] border border-white/[0.08] max-lg:hidden"
               aria-hidden
             />
-            <div className="portrait-frame aspect-[4/3] w-full sm:aspect-[16/10] lg:aspect-[4/5] lg:w-[21rem] xl:w-[24rem]">
+            <div className="portrait-frame aspect-[2/1] w-full sm:aspect-[16/10] lg:aspect-[4/5] lg:w-[21rem] xl:w-[24rem]">
               {/* eslint-disable-next-line @next/next/no-img-element -- plain img avoids optimizer 500s if sharp/path fails */}
               <img
                 src={photoSrc}
