@@ -19,7 +19,7 @@
 export const about = {
   paragraphs: [
     "Senior Telecommunications Engineer with 19+ years in multi-vendor network operations and automation. Leads O&M for IDEMIA MestaFusion ATMS across 100+ sites in KSA Central Region, with 97.8% YTD SLA compliance and 21.2h average MTTR. Builds Python and PowerShell tools and Power BI dashboards with Generative and Agentic AI-assisted development, cutting daily data processing by 65–80%.",
-    "I design and supervise specialized AI agents that help run operations: ingesting and tracking field tickets against SLAs, maintaining a live map of deployed sites, reporting spare-parts usage, and supporting planning and timesheet workflows. I review their output and keep final decisions with me.",
+    "I design and supervise specialized AI agents that help run operations: ingesting and tracking field tickets against SLAs, maintaining a live map of deployed sites, reporting spare-parts usage, and supporting my own planning and timesheets. I review their output and keep final decisions with me.",
   ],
 };
 
