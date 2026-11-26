@@ -322,17 +322,19 @@ export const education: EducationItem[] = [
 export const certifications = [
   {
     title: "Professional Engineer (PE)",
-    institution:
-      "Saudi Council of Engineers (SCE No. 241763) • Member since 2015, PE since 2026",
+    institution: "Saudi Council of Engineers",
+    numbers: ["SCE No. 241763", "Member since 2015, PE since 2026"],
   },
   {
     title: "Conferred ASEAN Engineer (AE)",
-    institution: "ASEAN Federation of Engineering Organisations (AFEO No. 7542)",
+    institution: "ASEAN Federation of Engineering Organisations",
+    numbers: ["AFEO No. 7542"],
   },
   {
     title:
       "Licensed Professional Electronics Engineer (PECE) and Electronics Engineer (ECE)",
-    institution: "Professional Regulation Commission (PRC), Philippines (PECE Lic. No. 0000992 • ECE Lic. No. 0036118)",
+    institution: "Professional Regulation Commission (PRC), Philippines",
+    numbers: ["PECE Lic. No. 0000992", "ECE Lic. No. 0036118"],
   },
   {
     title: "Certified General Security Professional (CGSP)",

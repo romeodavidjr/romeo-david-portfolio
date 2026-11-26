@@ -86,7 +86,21 @@ export default function Education() {
                       <h3 className="text-base font-semibold leading-snug text-text sm:text-[1.0625rem]">
                         {item.title}
                       </h3>
-                      <p className="label-mono mt-1.5 text-pretty !leading-[1.6]">{item.institution}</p>
+                      <p className="label-mono mt-1.5 text-pretty !leading-[1.6]">
+                        <span className="block">{item.institution}</span>
+                        {item.numbers?.map((line) => (
+                          <span
+                            key={line}
+                            className={
+                              /No\./.test(line)
+                                ? "block whitespace-nowrap"
+                                : "block"
+                            }
+                          >
+                            {line}
+                          </span>
+                        ))}
+                      </p>
                     </div>
                   </li>
                 );
