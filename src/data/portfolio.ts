@@ -18,8 +18,7 @@
 
 export const about = {
   paragraphs: [
-    "Results-driven Senior Telecommunications Engineer with 19+ years of experience in telecom project management, multi-vendor network operations, and custom automation development. Currently serving as Data & Automation Team Lead at ASTEK Saudi Arabia Limited, leading Operations & Maintenance for IDEMIA MestaFusion Automatic Traffic Monitoring Systems (ATMS) across 100+ sites in the KSA Central Region.",
-    "Achieved 97.8% YTD SLA compliance with an average MTTR of 21.2 hours. Independently developed six custom automation tools (Python and PowerShell) and Power BI dashboards that reduced daily data-processing time by 65–80%. Skilled in Generative AI and Agentic AI-assisted development, cross-functional leadership, and delivering clear technical insights to stakeholders.",
+    "Senior Telecommunications Engineer with 19+ years in multi-vendor network operations and automation. Leads O&M for IDEMIA MestaFusion ATMS across 100+ sites in KSA Central Region, with 97.8% YTD SLA compliance and 21.2h average MTTR. Builds Python and PowerShell tools and Power BI dashboards with Generative and Agentic AI-assisted development, cutting daily data processing by 65–80%.",
     "I design and supervise specialized AI agents that help run operations: ingesting and tracking field tickets against SLAs, maintaining a live map of deployed sites, reporting spare-parts usage, and supporting planning and timesheet workflows. I review their output and keep final decisions with me.",
   ],
   highlights: [
@@ -73,7 +72,7 @@ export const achievements: Achievement[] = [
     value: "6",
     label: "Production Tools Delivered",
     description:
-      "Independently developed 6 custom automation tools for ATMS operations, plus Power BI dashboards.",
+      "Built and use 6 custom automation tools for ATMS operations, plus Power BI dashboards.",
     emphasis: "highlight",
   },
 ];
@@ -97,40 +96,40 @@ export const experience: ExperienceItem[] = [
     bullets: [
       "Lead O&M for IDEMIA MestaFusion ATMS across the KSA Central Region, overseeing technical support and cross-regional collaboration for 100+ live traffic monitoring sites.",
       "Achieved 97.8% YTD SLA compliance across 406 O&M tickets with zero overdue tickets and 100% restoration rate; maintained an average MTTR of 21.2 hours.",
-      "Independently developed and actively use six custom automation tools that transformed daily ATMS operations.",
+      "Built and use custom automation tools for daily ATMS operations.",
       "Built interactive Power BI dashboards visualizing traffic data, hourly trends, and site performance, enabling 65–80% faster reporting and decision-making.",
       "Led site surveys, audits, new site installations, and pre-rollout firmware/patch testing (providing feedback to IDEMIA France).",
     ],
     nestedTools: [
       {
-        name: "Traffic Data Analysis Tool",
+        name: "Fleet Map",
         description:
-          "Processes traffic event XML files into daily/master CSV reports (vehicle counts, speeds, offenses) with geospatial analysis.",
+          "Live, color-coded map of ATMS sites inside TicketFlow, with weather and site thumbnails.",
       },
       {
         name: "Traffic Violation Manager (TVM)",
         description:
-          "Simplifies case review by organizing violation files and media by site, type, and lane, with photo and video playback, EXIF verification, and Excel and one-page PDF reports.",
+          "Organizes violation files and media by site, type, and lane, with playback, EXIF checks, and Excel and PDF reports.",
+      },
+      {
+        name: "Traffic Data Analysis Tool",
+        description:
+          "Processes traffic event XML into daily and master CSV reports with geospatial analysis.",
       },
       {
         name: "Hardware Serial Manager (HSM)",
         description:
-          "Scrapes cabinet serials into the inventory for easier tracking, then syncs the confirmed update to Drive without duplicate rows.",
-      },
-      {
-        name: "SMART Drive Health Monitor",
-        description:
-          "PowerShell-based field tool for remote SMART health monitoring of HDDs and SSDs on ATMS devices via SSH. Collects drive health data, detects issues, provides replacement recommendations, and generates XML reports.",
+          "Pulls cabinet serials into the inventory and syncs confirmed updates without duplicates.",
       },
       {
         name: "Spare Usage",
         description:
-          "Tracks spare-parts usage by site for restoration, PMR, and special tasks, with filters by spare type and monthly usage reports.",
+          "Tracks spare parts by site and task, with monthly usage reports.",
       },
       {
-        name: "Fleet Map",
+        name: "SMART Drive Health Monitor",
         description:
-          "Built a live map of the ATMS sites inside TicketFlow that works across different devices, with color-coded pins by ticket status, site thumbnails, and on-map weather with a 6-hour peek.",
+          "PowerShell tool that checks HDD/SSD health remotely over SSH and generates XML reports.",
       },
     ],
   },
@@ -211,34 +210,34 @@ export const projects: Project[] = [
       "Six tools for traffic reporting, violation review, serial inventory, drive health, spare usage, and a live site map.",
     items: [
       {
-        name: "Traffic Data Analysis Tool",
+        name: "Fleet Map",
         description:
-          "Processes traffic event XML files into daily/master CSV reports (vehicle counts, speeds, offenses) with geospatial analysis.",
+          "Live, color-coded map of ATMS sites inside TicketFlow, with weather and site thumbnails.",
       },
       {
         name: "Traffic Violation Manager (TVM)",
         description:
-          "Simplifies case review by organizing violation files and media by site, type, and lane, with photo and video playback, EXIF verification, and Excel and one-page PDF reports.",
+          "Organizes violation files and media by site, type, and lane, with playback, EXIF checks, and Excel and PDF reports.",
+      },
+      {
+        name: "Traffic Data Analysis Tool",
+        description:
+          "Processes traffic event XML into daily and master CSV reports with geospatial analysis.",
       },
       {
         name: "Hardware Serial Manager (HSM)",
         description:
-          "Scrapes cabinet serials into the inventory for easier tracking, then syncs the confirmed update to Drive without duplicate rows.",
-      },
-      {
-        name: "SMART Drive Health Monitor",
-        description:
-          "PowerShell-based field tool for remote SMART health monitoring of HDDs and SSDs on ATMS devices via SSH. Collects drive health data, detects issues, provides replacement recommendations, and generates XML reports.",
+          "Pulls cabinet serials into the inventory and syncs confirmed updates without duplicates.",
       },
       {
         name: "Spare Usage",
         description:
-          "Tracks spare-parts usage by site for restoration, PMR, and special tasks, with filters by spare type and monthly usage reports.",
+          "Tracks spare parts by site and task, with monthly usage reports.",
       },
       {
-        name: "Fleet Map",
+        name: "SMART Drive Health Monitor",
         description:
-          "Built a live map of the ATMS sites inside TicketFlow that works across different devices, with color-coded pins by ticket status, site thumbnails, and on-map weather with a 6-hour peek.",
+          "PowerShell tool that checks HDD/SSD health remotely over SSH and generates XML reports.",
       },
     ],
     technologies: ["Python", "GUI", "CSV/Excel", "Geospatial Analysis", "PDF reports"],
@@ -277,7 +276,9 @@ export const skillGroups = [
     title: "Automation & Analytics",
     skills: [
       "Python",
+      "PowerShell",
       "Power BI Dashboards",
+      "OCR",
       "Generative AI & Agentic AI-assisted Development",
     ],
   },
@@ -313,7 +314,7 @@ export const education: EducationItem[] = [
       "Master of Science in Electronics & Communications Engineering (Major in Control Systems)",
     institution: "Mapúa Institute of Technology, Philippines",
     details:
-      "Completed 31 graduate units · Emerson Process Management (EPM) Company Scholar",
+      "2008–2009 · Completed 31 graduate units · Emerson Process Management (EPM) Company Scholar",
     type: "degree",
   },
   {
@@ -326,8 +327,9 @@ export const education: EducationItem[] = [
 
 export const certifications = [
   {
-    title: "Registered Engineer (E)",
-    institution: "Saudi Council of Engineers",
+    title: "Professional Engineer (PE)",
+    institution:
+      "Saudi Council of Engineers (SCE No. 241763) • Member since 2015, PE since 2026",
   },
   {
     title: "Conferred ASEAN Engineer (AE)",
