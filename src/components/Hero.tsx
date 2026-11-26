@@ -67,6 +67,12 @@ export default function Hero() {
               ) : null}
             </p>
 
+            <p className="label-mono animate-fade-in-up animation-delay-200 mt-4 max-w-xl text-pretty opacity-0">
+              Based in Riyadh · Open to relocation: Europe, US, Canada, Australia,{" "}
+              <span className="whitespace-nowrap">New Zealand</span>,{" "}
+              <span className="whitespace-nowrap">Middle East</span>
+            </p>
+
             <p className="animate-fade-in-up animation-delay-300 mt-5 max-w-xl text-base leading-relaxed text-text-muted opacity-0 sm:text-lg">
               {siteConfig.tagline}
             </p>
@@ -110,9 +116,6 @@ export default function Hero() {
               />
             </div>
             </div>
-            <figcaption className="mt-3 flex items-center justify-between gap-4 lg:mt-6">
-              <span className="label-mono">{siteConfig.location}</span>
-            </figcaption>
           </figure>
         </div>
 
