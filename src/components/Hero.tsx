@@ -7,12 +7,12 @@ import SignalWaves from "./SignalWaves";
 
 /**
  * KPI strip — figures mirror the O&M results stated in portfolio.ts
- * (406 tickets, 97.8% YTD SLA, 21.2h MTTR, zero overdue, 100% restoration).
+ * (458 tickets, 98.0% YTD SLA, 20.1h MTTR, zero overdue, 100% restoration).
  */
 const heroStats = [
-  { value: "406", label: "O&M tickets" },
-  { value: "97.8%", label: "YTD SLA compliance" },
-  { value: "21.2h", label: "Average MTTR" },
+  { value: "458", label: "O&M tickets" },
+  { value: "98.0%", label: "YTD SLA compliance" },
+  { value: "20.1h", label: "Average MTTR" },
   { value: "Zero", label: "Overdue tickets" },
   { value: "100%", label: "Restoration rate" },
 ];

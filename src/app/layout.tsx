@@ -38,7 +38,7 @@ const jetbrainsMono = JetBrains_Mono({
 const pageTitle =
   "Romeo B. David Jr. | Senior Telecommunications Engineer & Automation";
 const pageDescription =
-  "Senior Telecom Engineer: 97.8% SLA across 100+ ATMS sites, 21.2h MTTR, and Python/Power BI automation tools. Based in Riyadh, open to relocation.";
+  "Senior Telecom Engineer: 98.0% SLA across 100+ ATMS sites, 20.1h MTTR, and Python/Power BI automation tools. Based in Riyadh, open to relocation.";
 
 export const metadata: Metadata = {
   title: {

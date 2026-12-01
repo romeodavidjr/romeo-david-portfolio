@@ -4,7 +4,7 @@
   copyrightName: "Romeo B. David Jr., PECE, ASEAN Eng., P. Eng. (SCE)",
   title: "Senior Telecommunications Engineer | Data & Automation Team Lead",
   tagline:
-    "19+ years in telecom operations. 97.8% SLA across 100+ ATMS sites, with automation tools I built and use daily.",
+    "19+ years in telecom operations. 98.0% SLA across 100+ ATMS sites, with automation tools I built and use daily.",
   email: "romeo_davidjr@yahoo.com",
   linkedin: "https://linkedin.com/in/romeodavidjr",
   linkedinDisplay: "linkedin.com/in/romeodavidjr",
@@ -18,7 +18,7 @@
 
 export const about = {
   paragraphs: [
-    "Senior Telecommunications Engineer with 19+ years in multi-vendor network operations and automation. Leads O&M for IDEMIA MestaFusion ATMS across 100+ sites in KSA Central Region, with 97.8% YTD SLA compliance and 21.2h average MTTR. Builds Python and PowerShell tools and Power BI dashboards with Generative and Agentic AI-assisted development, cutting daily data processing by 65–80%.",
+    "Senior Telecommunications Engineer with 19+ years in multi-vendor network operations and automation. Leads O&M for IDEMIA MestaFusion ATMS across 100+ sites in KSA Central Region, with 98.0% YTD SLA compliance and 20.1h average MTTR. Builds Python and PowerShell tools and Power BI dashboards with Generative and Agentic AI-assisted development, cutting daily data processing by 65–80%.",
     "I design and supervise specialized AI agents that help run operations: ingesting and tracking field tickets against SLAs, maintaining a live map of deployed sites, reporting spare-parts usage, and supporting my own planning and timesheets. I review their output and keep final decisions with me.",
   ],
 };
@@ -32,13 +32,13 @@ export type Achievement = {
 
 export const achievements: Achievement[] = [
   {
-    value: "97.8%",
+    value: "98.0%",
     label: "YTD SLA Compliance",
-    description: "Across 406 O&M tickets with zero overdue tickets and full restoration rate.",
+    description: "Across 458 O&M tickets with zero overdue tickets and full restoration rate.",
     emphasis: "metric",
   },
   {
-    value: "21.2h",
+    value: "20.1h",
     label: "Average MTTR",
     description: "Mean time to restore maintained across live ATMS operations.",
     emphasis: "metric",
@@ -89,7 +89,7 @@ export const experience: ExperienceItem[] = [
     location: "Riyadh, KSA",
     bullets: [
       "Lead O&M for IDEMIA MestaFusion ATMS across the KSA Central Region, overseeing technical support and cross-regional collaboration for 100+ live traffic monitoring sites.",
-      "Achieved 97.8% YTD SLA compliance across 406 O&M tickets with zero overdue tickets and 100% restoration rate; maintained an average MTTR of 21.2 hours.",
+      "Achieved 98.0% YTD SLA compliance across 458 O&M tickets with zero overdue tickets and 100% restoration rate; maintained an average MTTR of 20.1 hours.",
       "Built and use custom automation tools for daily ATMS operations.",
       "Built interactive Power BI dashboards visualizing traffic data, hourly trends, and site performance, enabling 65–80% faster reporting and decision-making.",
       "Led site surveys, audits, new site installations, and pre-rollout firmware/patch testing (providing feedback to IDEMIA France).",
